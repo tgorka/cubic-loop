@@ -37,7 +37,7 @@ jobs:
         run: bun run check
 
       - name: Create release PR or tag
-        uses: changesets/action@v1
+        uses: changesets/action@v2
         with:
           version: bun run changeset version
           publish: bun run changeset tag
